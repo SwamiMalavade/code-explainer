@@ -1,70 +1,203 @@
-# Getting Started with Create React App
+# ⚡ Code Explainer
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An AI-powered web application that provides line-by-line explanations of your code using Cohere's advanced language models.
 
-## Available Scripts
+## 📋 Overview
 
-In the project directory, you can run:
+Code Explainer is a modern React application that helps developers understand code by providing detailed, beginner-friendly explanations for each line or block of code. Simply paste your code, click "Explain Code," and get instant AI-generated insights.
+
+## ✨ Features
+
+- **🤖 AI-Powered Analysis**: Utilizes Cohere's command-a-03-2025 model for accurate code explanations
+- **📝 Line-by-Line Breakdown**: Get detailed explanations for each line or meaningful block of code
+- **🌈 Multi-Language Support**: Works with JavaScript, React, TypeScript, Node.js, Python, HTML, and CSS
+- **🎨 Modern UI**: Beautiful dark-themed interface with gradient accents
+- **⚡ Real-Time Processing**: Instant explanations with loading states and error handling
+- **📱 Split-View Layout**: Side-by-side code input and explanation panels
+- **🔍 Smart Detection**: Automatically detects unsupported languages and invalid code
+
+## 🛠️ Technologies Used
+
+- **Frontend Framework**: React 19.2.3
+- **UI Library**: Material-UI (MUI) 7.3.6
+- **AI Integration**: Cohere AI API
+- **Styling**: Emotion (CSS-in-JS)
+- **Build Tool**: Create React App
+- **Testing**: React Testing Library & Jest
+
+## 📦 Prerequisites
+
+Before you begin, ensure you have the following installed:
+
+- **Node.js** (v14 or higher)
+- **npm** (v6 or higher)
+- **Cohere API Key** (Sign up at [cohere.com](https://cohere.com) to get your free API key)
+
+## 🚀 Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone <your-repository-url>
+   cd code-explainer
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Configure environment variables**
+
+   Create a `.env` file in the project root:
+
+   ```bash
+   REACT_APP_COHERE_API_KEY=your_api_key_here
+   ```
+
+   Replace `your_api_key_here` with your actual Cohere API key.
+
+4. **Start the development server**
+
+   ```bash
+   npm start
+   ```
+
+5. **Open your browser**
+
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## 🎯 Usage
+
+1. **Paste Your Code**: Enter or paste your code into the left panel
+2. **Click Explain Code**: Press the "Explain Code ✨" button
+3. **View Explanations**: See line-by-line explanations appear in the right panel
+4. **Hover for Effects**: Hover over explanation cards for interactive effects
+
+### Supported Languages
+
+- JavaScript
+- React
+- TypeScript
+- Node.js
+- Python
+- HTML
+- CSS
+
+## 📁 Project Structure
+
+```
+code-explainer/
+├── public/
+│   ├── index.html
+│   ├── favicon.ico
+│   └── manifest.json
+├── src/
+│   ├── App.js              # Main application component
+│   ├── App.css             # Application styles
+│   ├── config.js           # Configuration (API key)
+│   ├── constants.js        # Constants and prompt template
+│   ├── index.js            # Application entry point
+│   └── index.css           # Global styles
+├── .env                    # Environment variables (create this)
+├── package.json            # Project dependencies
+└── README.md              # Project documentation
+```
+
+## 🎨 Key Components
+
+### Main App Component
+
+- **CodeInputPanel**: Text area for code input with language chips
+- **ExplanationPanel**: Displays AI-generated explanations
+- **Header**: Application title and branding
+- **ExplanationCard**: Individual explanation card with hover effects
+
+### Core Functions
+
+- **explainCode()**: Handles API communication with Cohere
+- Error handling for rate limits, unsupported languages, and invalid code
+- JSON parsing for structured explanations
+
+## 📜 Available Scripts
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the app in development mode at [http://localhost:3000](http://localhost:3000)
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in interactive watch mode
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Builds the app for production to the `build` folder
 
 ### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+**Note**: This is a one-way operation. Use only if you need full control over the build configuration.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ Configuration
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+The application requires a Cohere API key to function. You can obtain one by:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. Visiting [cohere.com](https://cohere.com)
+2. Creating a free account
+3. Generating an API key from your dashboard
+4. Adding it to your `.env` file as `REACT_APP_COHERE_API_KEY`
 
-## Learn More
+## 🔒 Environment Variables
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+| Variable                   | Description         | Required |
+| -------------------------- | ------------------- | -------- |
+| `REACT_APP_COHERE_API_KEY` | Your Cohere API key | Yes      |
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🎨 Theme & Styling
 
-### Code Splitting
+The application features a modern dark theme with:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+- **Primary Color**: Cyan (#00d9ff)
+- **Secondary Color**: Green (#00ff88)
+- **Background**: Dark gradient (#0a0a0f to #1a1a2e)
+- **Font**: JetBrains Mono (monospace)
 
-### Analyzing the Bundle Size
+## 🐛 Error Handling
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+The app handles various error scenarios:
 
-### Making a Progressive Web App
+- **Rate Limit Exceeded**: Displays a friendly message to retry later
+- **Unsupported Language**: Lists detected language and supported alternatives
+- **Invalid Code**: Prompts user to enter valid code
+- **API Errors**: Shows descriptive error messages
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## 🤝 Contributing
 
-### Advanced Configuration
+Contributions are welcome! Feel free to:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- Report bugs
+- Suggest new features
+- Submit pull requests
 
-### Deployment
+## 📄 License
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+This project is open source and available under the MIT License.
 
-### `npm run build` fails to minify
+## 🙏 Acknowledgments
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Built with [Create React App](https://create-react-app.dev/)
+- Powered by [Cohere AI](https://cohere.com)
+- UI components from [Material-UI](https://mui.com)
+
+## 📞 Support
+
+If you encounter any issues or have questions:
+
+1. Check the console for error messages
+2. Ensure your API key is correctly configured
+3. Verify you have an active internet connection
+4. Check Cohere API status
+
+---
+
+Made with ⚡ by developers, for developers
